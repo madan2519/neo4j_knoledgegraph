@@ -1,4 +1,4 @@
-# Neo4j Knowledge Graph with Pinecone Vector Database
+# Hybrid Agentic RAG System using Neo4j Knowledge Graph + Pinecone Vector Search
 
 A sophisticated knowledge management system that combines Neo4j graph database with Pinecone vector database to create an intelligent knowledge agent capable of answering questions using both structured metadata and semantic search.
 
